@@ -48,12 +48,14 @@
               "funktionen/stimmen",
               "funktionen/email-benachrichtigung",
               "funktionen/erster-satz",
+              "funktionen/bekannte-anrufer-begruessen",
               "funktionen/oeffnungszeiten",
               "funktionen/fähigkeiten",
               "funktionen/weiterleitungen",
               "funktionen/anrufbehandlung",
               "funktionen/sms-an-anrufer",
               "funktionen/email-an-anrufer",
+              "funktionen/whatsapp-an-anrufer",
               "funktionen/erweiterte-einstellungen"
             ]
           },
