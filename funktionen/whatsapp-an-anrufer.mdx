@@ -1,0 +1,99 @@
+---
+title: "WhatsApp an Anrufer"
+description: "Felix schickt dem Anrufer noch im Gespräch eine kurze WhatsApp-Nachricht, zum Beispiel mit dem nächsten Schritt oder Ihrem Terminlink"
+---
+
+## Überblick
+
+Felix kann dem Anrufer noch **während des Gesprächs** eine **kurze WhatsApp-Nachricht** schicken: was besprochen wurde und wie es weitergeht, auf Wunsch mit Ihrem Terminlink oder einer Ihrer Vorlagen.
+
+<Info>
+  Das ist optional und passiert nur, wenn Sie es einschalten. Felix fragt den Anrufer vorher, ob er die Nachricht schicken darf, und schickt sie erst nach dem Ja.
+</Info>
+
+## Wann Felix WhatsApp anbietet
+
+- Felix bietet WhatsApp an, wenn der Anrufer etwas schriftlich braucht (Infos, einen Link aus einer Vorlage, die nächsten Schritte) oder es sich wünscht. Felix fasst nicht jedes Gespräch ungefragt per WhatsApp zusammen.
+- Eine Bestätigung, zum Beispiel einer Schadenmeldung oder eines Rückrufwunsches, schickt Felix am Ende, kurz bevor das Gespräch endet, mit dem Wichtigsten darin. Infos aus einer Vorlage schickt er gleich.
+
+## Aktivieren
+
+<Steps>
+  <Step title="Einstellungen öffnen">
+    Navigieren Sie zu **Assistenten** und öffnen Sie den Tab **WhatsApp an Anrufer**
+  </Step>
+  <Step title="WhatsApp aktivieren">
+    Schalten Sie **WhatsApp während des Anrufs** ein
+  </Step>
+  <Step title="Zeitraum festlegen">
+    Wählen Sie unter **Wann per WhatsApp**, wie weit Felix gehen darf (siehe [Kostenlos oder kostenpflichtig](#kostenlos-oder-kostenpflichtig))
+  </Step>
+  <Step title="Vorlagen anlegen (optional)">
+    Legen Sie bei Bedarf Vorlagen an
+  </Step>
+  <Step title="Speichern">
+    Klicken Sie auf **Speichern**
+  </Step>
+</Steps>
+
+<Note>
+  Ohne verbundene WhatsApp-Nummer kann Felix nichts per WhatsApp schicken. Sehen Sie den Tab nicht oder ist der Schalter grau, schreiben Sie uns. Dann schalten wir WhatsApp für Sie frei und helfen beim Verbinden der Nummer.
+</Note>
+
+## Wann es klappt
+
+Felix schreibt nur in einen **bestehenden WhatsApp-Chat**. Der Anrufer muss Ihnen also schon einmal selbst per WhatsApp geschrieben haben. Eine Nachricht von Ihnen allein (zum Beispiel eine Kampagne oder eine Terminbestätigung) reicht nicht.
+
+- **Kein Chat bisher:** Felix bietet WhatsApp nicht an.
+- **Anruf vom Festnetz:** Das geht, wenn Felix den Anrufer als Kunden erkennt (Rufnummernübermittlung an) und dieser Kunde schon einen WhatsApp-Chat mit Ihnen hat, zum Beispiel über sein Handy.
+- **Weiterleitung oder anonyme Nummer:** Hier erkennt Felix den Anrufer nicht, Felix schreibt nicht.
+- **Chats mit dem Label „Privat“:** Hier schreibt Felix nie.
+- **Nennt der Anrufer eine andere WhatsApp-Nummer:** Felix schreibt nur in den Chat, den der Kunde schon mit Ihnen hat.
+
+## Kostenlos oder kostenpflichtig
+
+Unter **Wann per WhatsApp** legen Sie fest:
+
+- **Nur innerhalb von 24 Stunden (kostenlos):** Felix schreibt nur an Kunden, die Ihnen in den letzten 24 Stunden per WhatsApp geschrieben haben. Sonst bietet Felix WhatsApp nicht an.
+- **Auch nach 24 Stunden (kostenpflichtig):** Felix schreibt auch an Kunden, die länger nicht geschrieben haben. WhatsApp erlaubt das nur mit einer von Meta freigegebenen Vorlage (`antwort_aus_anruf`). Meta berechnet dafür eine Gebühr pro Nachricht über die Zahlungsmethode in Ihrem Meta-Konto.
+
+Für die zweite Option muss die Vorlage bei Meta freigegeben und eine Zahlungsmethode hinterlegt sein. Beides prüft HalloFelix im Tab und zeigt, was noch fehlt. Ein Admin Ihres Teams kann die Vorlage dort einreichen. Meta prüft sie meist innerhalb weniger Minuten.
+
+<Warning>
+  Bis alles bereit ist, schickt Felix WhatsApp nur innerhalb von 24 Stunden.
+</Warning>
+
+## Was Felix schreibt, und was nicht
+
+- Felix schreibt 2 bis 3 kurze Sätze selbst, passend zum Gespräch, in der Anrede des Gesprächs (Sie oder du).
+- **Links, Internet- und E-Mail-Adressen und Telefonnummern schreibt Felix nie selbst.** Die kommen nur aus Ihren Vorlagen. Gibt es keine passende Vorlage, geht die Nachricht ohne Link raus.
+- Felix schreibt nur, was im Gespräch gesagt wurde oder in seinen Anweisungen steht: keine Zusagen zu Leistungen, Deckung, Preisen oder Fristen, keine Gesundheitsangaben und keine Vertrags-, Konto- oder Ausweisnummern.
+- Den Link aus **Termin per Link** kann Felix automatisch per WhatsApp schicken.
+
+## Vorlagen
+
+Unter **Vorlagen (optional)** hinterlegen Sie feste Texte mit Links oder Infos, die Felix unverändert an seine Nachricht anhängt, zum Beispiel einen Anfahrtslink oder ein Formular. Pro Vorlage legen Sie einen Namen, eine Bedingung (wann sie passt) und den Text fest. Bereits angelegte SMS-Vorlagen können Sie übernehmen.
+
+## Gut zu wissen
+
+- Trennt Meta die Verbindung, geht über die Nummer nichts per WhatsApp, bis Sie sie neu verbinden.
+- Geht eine Nachricht nicht raus, bietet Felix WhatsApp in diesem Gespräch nicht weiter an und folgt dem, was möglich ist (zum Beispiel SMS, wenn Sie sie eingeschaltet haben).
+
+## Weiterführende Links
+
+<CardGroup cols={2}>
+  <Card
+    title="SMS an Anrufer"
+    icon="message-sms"
+    href="/funktionen/sms-an-anrufer"
+  >
+    Dieselbe Funktion per SMS
+  </Card>
+  <Card
+    title="E-Mail an Anrufer"
+    icon="envelope"
+    href="/funktionen/email-an-anrufer"
+  >
+    Dieselbe Funktion per E-Mail
+  </Card>
+</CardGroup>
