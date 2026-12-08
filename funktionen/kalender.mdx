@@ -8,29 +8,46 @@ description: "Verbinden Sie Ihren Kalender mit HalloFelix für automatische Term
 Mit der Kalender-Integration kann Felix Ihre Verfügbarkeit prüfen und automatisch Termine mit Kunden vereinbaren.
 
 <Info>
-  Die Kalender-Integration erfolgt über Nylas und unterstützt Google Calendar, Outlook, iCloud und weitere Kalender-Dienste.
+  Unterstützt werden Google Calendar, Microsoft Outlook (auch Microsoft 365) und iCloud.
 </Info>
 
 ## Kalender verbinden
 
 <Steps>
-  <Step title="Integration öffnen">
-    Navigieren Sie im HalloFelix Dashboard zu **Einstellungen** → **Integrationen** → **Kalender**
+  <Step title="Kalender öffnen">
+    Klicken Sie links auf **Kalender** und oben rechts auf **Kalender hinzufügen**
   </Step>
-  <Step title="Kalender-Dienst auswählen">
-    Klicken Sie auf **Kalender verbinden** und wählen Sie Ihren Kalender-Anbieter:
-    - Google Calendar
-    - Microsoft Outlook / Office 365
-    - Apple iCloud
-    - Exchange
+  <Step title="Anbieter auswählen">
+    Wählen Sie Ihren Kalender-Anbieter: **Google Calendar**, **Microsoft Outlook** oder **iCloud**
   </Step>
-  <Step title="Authentifizierung">
-    Melden Sie sich bei Ihrem Kalender-Dienst an und erteilen Sie die erforderlichen Berechtigungen
+  <Step title="Anmelden">
+    Melden Sie sich bei Ihrem Kalender-Anbieter an und erteilen Sie die erforderlichen Berechtigungen
   </Step>
-  <Step title="Kalender auswählen">
-    Wählen Sie aus, welche Kalender Felix nutzen soll
+  <Step title="Kalender und Assistenten auswählen">
+    Wählen Sie den Kalender aus, den Felix nutzen soll, und unter **Zu welchen Assistenten hinzufügen?** Ihren Telefon-Assistenten
   </Step>
 </Steps>
+
+## Terminbuchung im Assistenten einschalten
+
+<Steps>
+  <Step title="Assistenten öffnen">
+    Öffnen Sie links **Assistenten** und klicken Sie auf Ihren Telefon-Assistenten. Wechseln Sie oben zum Tab **Kalender**
+  </Step>
+  <Step title="Terminbuchungsmodus wählen">
+    Wählen Sie unter **Terminbuchungsmodus** entweder **Direkte Kalenderbuchung** (Felix trägt den Termin selbst ein) oder **Terminbuchung per SMS-Link** (der Anrufer bekommt einen Link zum Buchen)
+  </Step>
+  <Step title="Einrichtung abschließen">
+    Bei direkter Buchung zeigt **Einrichtung**, was noch fehlt: **Kalender hinzugefügt** und **Termintypen erstellt**. Klicken Sie auf einen offenen Punkt, um ihn zu erledigen
+  </Step>
+  <Step title="Speichern">
+    Klicken Sie oben rechts auf **Speichern**
+  </Step>
+</Steps>
+
+<Note>
+  **Assistenten** sehen nur Admins Ihres Teams.
+</Note>
 
 ## Wie Felix Termine bucht
 
@@ -49,15 +66,14 @@ Mit der Kalender-Integration kann Felix Ihre Verfügbarkeit prüfen und automati
   </Step>
 </Steps>
 
-## Anweisungen für Kalender
+## Termintypen
 
-Für jeden verbundenen Kalender können Sie Anweisungen hinterlegen:
+Mit Termintypen legen Sie fest, welche Termine Felix bucht. Für jeden Termintyp tragen Sie ein:
 
-```text Beispiel
-Termine sind in 30-Minuten-Slots verfügbar.
-Keine Termine vor 9 Uhr oder nach 17 Uhr.
-Freitags nur bis 15 Uhr.
-```
+- **Name**, z. B. „Erstberatung“
+- **Bedingung**: wann Felix diesen Termintyp verwendet
+- **Standard-Dauer (Minuten)**
+- **Vorlaufzeit**: wie kurzfristig frühestens gebucht werden darf
 
 ## Weiterführende Links
 
