@@ -50,7 +50,7 @@
               "funktionen/erster-satz",
               "funktionen/bekannte-anrufer-begruessen",
               "funktionen/oeffnungszeiten",
-              "funktionen/fähigkeiten",
+              "funktionen/faehigkeiten",
               "funktionen/weiterleitungen",
               "funktionen/anrufbehandlung",
               "funktionen/sms-an-anrufer",
@@ -164,13 +164,18 @@
     }
   },
   "footer": {
-    "socials": {
-    }
+    "socials": {}
   },
   "seo": {
     "indexHiddenPages": false
   },
   "metadata": {
     "robots": "noindex, nofollow"
-  }
+  },
+  "redirects": [
+    {
+      "source": "/funktionen/fähigkeiten",
+      "destination": "/funktionen/faehigkeiten"
+    }
+  ]
 }
