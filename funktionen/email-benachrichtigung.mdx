@@ -8,7 +8,7 @@ description: "Erhalten Sie automatisch Zusammenfassungen und Transkripte aller A
 Nach jedem Anruf sendet Felix automatisch eine E-Mail mit Zusammenfassung und Transkript. Sie können feste E-Mail-Adressen konfigurieren und intelligente Routing-Regeln erstellen.
 
 <Info>
-  Felix bietet zwei Arten von E-Mail-Benachrichtigungen: **Feste E-Mail-Adressen** (erhalten immer alle Anrufe) und **Bedingte E-Mail-Weiterleitung** (basierend auf Anrufinhalt).
+  Felix bietet zwei Arten von E-Mail-Benachrichtigungen: **Fixe E-Mail-Benachrichtigungen** (erhalten immer alle Anrufe) und **Bedingte E-Mail-Weiterleitung** (basierend auf Anrufinhalt).
 </Info>
 
 ![E-Mail-Benachrichtigungen Übersicht](/images/email-benachrichtigungen-overview.png)
@@ -22,24 +22,25 @@ Nach jedem Anruf bekommen Sie eine E-Mail mit:
 - **PDF-Anlage:** Professionell formatiert und archivierbar
 - **Metadaten:** Assistent-Name, Anrufstatus, Kosten
 
-## Feste E-Mail-Adressen
+## Fixe E-Mail-Benachrichtigungen
 
 Diese E-Mail-Adressen erhalten **IMMER** nach jedem Anruf eine Benachrichtigung.
 
 <Steps>
   <Step title="Einstellungen öffnen">
-    Navigieren Sie zu **Assistent-Einstellungen** → **E-Mail-Benachrichtigungen**
+    Öffnen Sie links **Assistenten** und klicken Sie auf Ihren Telefon-Assistenten. Wechseln Sie oben zum Tab **SMS / E-Mail** und dort zu **Interne E-Mail**
   </Step>
-  <Step title="Feste Empfänger hinzufügen">
-    Klicken Sie auf **Feste E-Mail-Adresse hinzufügen**
+  <Step title="E-Mail-Adresse eingeben">
+    Tragen Sie unter **Fixe E-Mail-Benachrichtigungen** eine E-Mail-Adresse ein
   </Step>
-  <Step title="E-Mail-Adressen eingeben">
-    Geben Sie die E-Mail-Adressen ein, die immer benachrichtigt werden sollen
-  </Step>
-  <Step title="Speichern">
-    Klicken Sie auf **Speichern**
+  <Step title="Adresse hinzufügen">
+    Drücken Sie Enter oder klicken Sie auf das **+** daneben. Die Adresse wird sofort gespeichert. Wiederholen Sie das für weitere Adressen
   </Step>
 </Steps>
+
+<Note>
+  **Assistenten** sehen nur Admins Ihres Teams.
+</Note>
 
 ![Feste E-Mail-Adressen konfigurieren](/images/email-benachrichtigungen-fixe.png)
 
@@ -52,17 +53,17 @@ Felix kann Anrufe basierend auf dem Gesprächsinhalt automatisch an verschiedene
 Definieren Sie in natürlicher Sprache, wann E-Mails an welche Adressen gehen sollen:
 
 <Steps>
-  <Step title="Routing-Bereich öffnen">
-    Scrollen Sie zu **Bedingte E-Mail-Weiterleitung**
+  <Step title="Bereich öffnen">
+    Im selben Tab (**SMS / E-Mail** → **Interne E-Mail**) finden Sie darunter **Bedingte E-Mail-Weiterleitung**
   </Step>
   <Step title="Regeln definieren">
     Schreiben Sie in natürlicher Sprache, wann welche E-Mail-Adresse benachrichtigt werden soll
   </Step>
-  <Step title="Fallback festlegen">
-    Definieren Sie eine Standard-Adresse, falls keine Regel zutrifft
+  <Step title="Standard-Adresse festlegen">
+    Schreiben Sie dazu, an wen die E-Mail geht, wenn keine Regel zutrifft (z.B. „Falls nichts zutrifft, sende standardmäßig eine Mail an …“)
   </Step>
   <Step title="Speichern">
-    Speichern Sie die Konfiguration
+    Klicken Sie oben rechts auf **Speichern**
   </Step>
 </Steps>
 

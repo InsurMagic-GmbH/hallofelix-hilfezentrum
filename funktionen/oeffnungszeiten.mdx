@@ -13,18 +13,22 @@ Legen Sie für jeden Wochentag Ihre Geschäftszeiten fest:
 
 <Steps>
   <Step title="Öffnungszeiten öffnen">
-    Navigieren Sie zu **Assistent-Einstellungen** → **Öffnungszeiten** → **Wöchentlich**
+    Öffnen Sie links **Assistenten** und klicken Sie auf Ihren Telefon-Assistenten. Wechseln Sie oben zum Tab **Öffnungszeiten** und dort zu **Wöchentlich**
   </Step>
   <Step title="Zeiten pro Tag festlegen">
-    Wählen Sie für jeden Tag (Montag-Sonntag):
-    - Eine Zeitspanne (z.B. 9:00 - 17:00)
-    - Zwei Zeitspannen mit Mittagspause (z.B. 9:00 - 12:00, 13:00 - 17:00)
-    - Oder "Geschlossen"
+    Für jeden Tag (Montag bis Sonntag):
+    - Schalter am Tag an: Zeitspanne eintragen (z.B. 9:00 - 17:00)
+    - Zusätzlich **Mittagspause** einschalten: zwei Zeitspannen (z.B. 9:00 - 12:00, 13:00 - 17:00)
+    - Schalter am Tag aus: der Tag ist „Geschlossen“
   </Step>
   <Step title="Speichern">
-    Klicken Sie auf **Speichern**
+    Klicken Sie oben rechts auf **Speichern**
   </Step>
 </Steps>
+
+<Note>
+  **Assistenten** sehen nur Admins Ihres Teams.
+</Note>
 
 **Beispiel:**
 ```
@@ -43,29 +47,29 @@ Definieren Sie spezielle Zeiträume für Urlaub, Feiertage oder Betriebsferien:
 
 <Steps>
   <Step title="Zeiträume öffnen">
-    Navigieren Sie zu **Öffnungszeiten** → **Geschlossene Zeiträume**
+    Wechseln Sie im Tab **Öffnungszeiten** zu **Geschlossene Zeiträume**
   </Step>
   <Step title="Zeitraum hinzufügen">
     Klicken Sie auf **Zeitraum hinzufügen**
   </Step>
-  <Step title="Daten festlegen">
-    Wählen Sie Start- und Enddatum
+  <Step title="Bezeichnung">
+    Geben Sie eine Bezeichnung ein (z.B. "Weihnachtsurlaub", "Betriebsferien"). Sie ist Pflicht
   </Step>
-  <Step title="Beschreibung">
-    Geben Sie eine Beschreibung ein (z.B. "Weihnachtsurlaub", "Betriebsferien")
+  <Step title="Daten festlegen">
+    Wählen Sie **Von** und **Bis**. Zeiträume dürfen sich nicht überschneiden
   </Step>
   <Step title="Optional: Eigene Begrüßung">
-    Sie können eine spezielle Begrüßung für diesen Zeitraum hinterlegen
+    Sie können eine eigene Begrüßung für diesen Zeitraum hinterlegen. Ohne eigene Begrüßung verwendet Felix die Begrüßung außerhalb der Öffnungszeiten
   </Step>
   <Step title="Speichern">
-    Speichern Sie den Zeitraum
+    Klicken Sie oben rechts auf **Speichern**
   </Step>
 </Steps>
 
 **Beispiel:**
 ```
 Zeitraum: 24.12.2026 - 02.01.2027
-Beschreibung: Weihnachtsurlaub
+Bezeichnung: Weihnachtsurlaub
 Begrüßung: "Frohe Weihnachten! Wir sind vom 24. Dezember bis 2. Januar im Urlaub..."
 ```
 
@@ -75,23 +79,17 @@ Begrüßung: "Frohe Weihnachten! Wir sind vom 24. Dezember bis 2. Januar im Urla
 
 Konfigurieren Sie unter [Erster Satz](/funktionen/erster-satz) eine alternative Begrüßung für Zeiten außerhalb Ihrer Geschäftszeiten.
 
-### Call-Routing nach Öffnungszeiten
+### Wer geht dran: nach Öffnungszeiten
 
-Sie können unterschiedliche Routing-Modi festlegen:
+Wer einen Anruf zuerst annimmt, kann während und außerhalb der Öffnungszeiten verschieden sein:
 
-<CardGroup cols={2}>
-  <Card title="Während Öffnungszeiten" icon="sun">
-    z.B. "Anklingeln" - Sie werden zuerst benachrichtigt
-  </Card>
-  <Card title="Außerhalb Öffnungszeiten" icon="moon">
-    z.B. "Felix (Sofort)" - Felix nimmt direkt ab
-  </Card>
-</CardGroup>
+1. **Felix**: Felix hebt sofort ab
+2. **Anklingeln**: Ihre Nummer klingelt zuerst, hebt niemand ab, geht Felix dran
+3. **Inaktiv**: Felix leitet alle Anrufe an Ihre hinterlegte Nummer weiter
 
-**Routing-Modi:**
-1. **Felix (Sofort)**: AI nimmt alle Anrufe sofort entgegen
-2. **Anklingeln**: Telefon klingelt kurz, bei keiner Antwort übernimmt Felix
-3. **Inaktiv**: Alle Anrufe gehen direkt zur Weiterleitungsnummer
+<Note>
+  Diese Einstellung finden Sie nicht im Telefon-Assistenten. Schreiben Sie uns an [support@hallofelix.de](mailto:support@hallofelix.de), dann stellen wir sie für Sie ein.
+</Note>
 
 ## Weiterführende Links
 
