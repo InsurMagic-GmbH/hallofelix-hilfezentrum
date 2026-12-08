@@ -10,9 +10,9 @@
   },
   "name": "HalloFelix - KI-Bürokraft von InsurMagic",
   "colors": {
-    "primary": "#5F2E6A",
-    "light": "#8B5A9A",
-    "dark": "#4A2355"
+    "primary": "#7020E8",
+    "light": "#C4A1F7",
+    "dark": "#5B1AC0"
   },
   "favicon": "/favicon.ico",
   "navigation": {
@@ -177,5 +177,14 @@
       "source": "/funktionen/fähigkeiten",
       "destination": "/funktionen/faehigkeiten"
     }
-  ]
+  ],
+  "fonts": {
+    "family": "Inter"
+  },
+  "background": {
+    "color": {
+      "light": "#F0F2F5",
+      "dark": "#111B21"
+    }
+  }
 }
