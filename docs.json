@@ -45,6 +45,7 @@
             "group": "Funktionen",
             "pages": [
               "funktionen/kalender",
+              "funktionen/calendly",
               "funktionen/stimmen",
               "funktionen/email-benachrichtigung",
               "funktionen/erster-satz",
