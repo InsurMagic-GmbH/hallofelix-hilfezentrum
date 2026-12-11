@@ -81,7 +81,8 @@
           {
             "group": "Integrationen",
             "pages": [
-              "integrationen/uebersicht"
+              "integrationen/uebersicht",
+              "integrationen/meinmvp"
             ]
           },
           {
