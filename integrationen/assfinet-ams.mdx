@@ -1,0 +1,95 @@
+---
+title: "assfinet AMS (ams.5 / ams.6) verbinden"
+description: "Verbinden Sie HalloFelix mit Ihrem assfinet-AMS-Bestand: eigenen API-Benutzer anlegen und in HalloFelix eintragen"
+---
+
+## Überblick
+
+Mit assfinet AMS holt HalloFelix Ihre Kunden, Verträge und Dokumente aus Ihrem Bestand und legt Notizen aus Anrufen in der Kundenakte ab. Dafür brauchen Sie einmalig einen **eigenen technischen Benutzer** für HalloFelix im assfinet AdminCenter. Das dauert etwa 10 Minuten.
+
+<Info>
+  Aus Datenschutzgründen braucht jeder Bestand einen eigenen Benutzer. Verwenden Sie keinen persönlichen Mitarbeiter-Zugang und keinen Sammelbenutzer von assfinet.
+</Info>
+
+**Das brauchen Sie:**
+
+- Administrator-Zugang zum assfinet AdminCenter Ihrer Lizenz
+- Eine eigene E-Mail-Adresse nur für diese Schnittstelle, zum Beispiel `api@ihr-maklerbuero.de`. Sie müssen die Mails dieser Adresse lesen können
+- Die Lizenznummer Ihres Bestands
+
+## Teil 1: API-Benutzer im AdminCenter anlegen
+
+<Steps>
+  <Step title="Benutzerverwaltung öffnen">
+    Öffnen Sie `my.assfinetcloud.de`, melden Sie sich als Administrator an und öffnen Sie die Kachel **Benutzerverwaltung**. Klicken Sie oben links auf das **Plus**.
+
+    ![Benutzerverwaltung mit Plus-Knopf](/images/assfinet-ams/schritt-1.png)
+  </Step>
+  <Step title="Benutzer anlegen">
+    Tragen Sie Ihre eigene Schnittstellen-Adresse als **E-Mail** ein, als **Vorname** `API` und als **Nachname** `InsurMagic`. Klicken Sie auf **Speichern**.
+
+    ![Benutzer erstellen](/images/assfinet-ams/schritt-2.png)
+
+    <Warning>
+      Der Name erscheint später im AMS als Bearbeiter und lässt sich danach nicht mehr ändern.
+    </Warning>
+  </Step>
+  <Step title="Freigabe hinzufügen">
+    Das Benutzerkonto öffnet sich. Klicken Sie bei **Freigaben** auf das **Plus**.
+
+    ![Freigaben mit Plus-Knopf](/images/assfinet-ams/schritt-3.png)
+  </Step>
+  <Step title="Lizenz und Profil wählen">
+    Wählen Sie als **Benutzerlizenz** „Mitarbeiter - Innendienst Vollzeit (ams6)" und als **Berechtigungsprofil** „Standard Mitarbeiter". Wenn Ihre Lizenz ein Profil „API" anbietet, nehmen Sie dieses. Klicken Sie auf **Speichern**.
+
+    ![Benutzerlizenz und Berechtigungsprofil wählen](/images/assfinet-ams/schritt-4.png)
+  </Step>
+  <Step title="Prüfen">
+    Unter **Freigaben** steht jetzt eine Zeile mit der Lizenz und dem Profil.
+
+    ![Freigabe in der Liste](/images/assfinet-ams/schritt-5.png)
+  </Step>
+  <Step title="Passwort festlegen und AGB bestätigen">
+    Klicken Sie links auf **Einladungs-E-Mail senden**. assfinet schickt eine E-Mail an die Adresse des Benutzers. Legen Sie über den Link darin das **Passwort** fest. Melden Sie sich danach **einmal mit diesem Benutzer im Browser an** und bestätigen Sie die **AGB**. Ohne diesen Schritt lässt assfinet die Verbindung nicht zu.
+
+    ![Einladungs-E-Mail senden](/images/assfinet-ams/schritt-6.png)
+  </Step>
+</Steps>
+
+## Teil 2: In HalloFelix verbinden
+
+<Steps>
+  <Step title="Integrationen öffnen">
+    Klicken Sie links unter **Konfiguration** auf **Integrationen**.
+  </Step>
+  <Step title="assfinet wählen">
+    Klicken Sie auf der Karte **assfinet (ams.5 / ams.6)** auf **Verbinden…**.
+  </Step>
+  <Step title="Zugangsdaten eintragen">
+    Tragen Sie ein:
+
+    - **Lizenznummer** Ihres Bestands, zum Beispiel `00571`
+    - **Technischer API-Benutzer (E-Mail)**: die Adresse aus Teil 1
+    - **Passwort**: das Passwort, das Sie festgelegt haben
+
+    Klicken Sie auf **Verbinden**.
+  </Step>
+</Steps>
+
+HalloFelix gleicht danach Ihre Kunden ab. Beim ersten Mal kann das einige Minuten dauern. Das Passwort wird nur für die Anmeldung verwendet und nicht gespeichert.
+
+<Note>
+  Die Karte **assfinet (ams.5 / ams.6)** sehen Sie nur, wenn HalloFelix sie für Ihr Büro freigeschaltet hat. Den Menüpunkt **Integrationen** sehen Admins Ihres Teams.
+</Note>
+
+## Fehlermeldungen
+
+| Meldung | Was tun |
+| --- | --- |
+| Zugangsdaten oder Lizenznummer ungültig | E-Mail, Passwort und Lizenznummer prüfen |
+| AGB nicht bestätigt | Teil 1, letzter Schritt: einmal im Browser mit dem API-Benutzer anmelden und die AGB bestätigen |
+| Nicht für die Lizenznummer freigeschaltet | Teil 1, Schritte 3 bis 5: Freigabe mit Lizenz und Profil prüfen |
+| Dieser Benutzer wird bereits für einen anderen Bestand verwendet | Für jeden Bestand einen eigenen Benutzer anlegen |
+| assfinet ist gerade nicht erreichbar | Später erneut versuchen |
+
+Kommen Sie nicht weiter? Schreiben Sie uns über den Support.
