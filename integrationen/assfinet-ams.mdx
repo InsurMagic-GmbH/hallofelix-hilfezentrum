@@ -8,7 +8,7 @@ description: "Verbinden Sie HalloFelix mit Ihrem assfinet-AMS-Bestand: eigenen A
 Mit assfinet AMS holt HalloFelix Ihre Kunden, Verträge und Dokumente aus Ihrem Bestand und legt Notizen aus Anrufen in der Kundenakte ab. Dafür brauchen Sie einmalig einen **eigenen technischen Benutzer** für HalloFelix im assfinet AdminCenter. Das dauert etwa 10 Minuten.
 
 <Info>
-  Aus Datenschutzgründen braucht jeder Bestand einen eigenen Benutzer. Verwenden Sie keinen persönlichen Mitarbeiter-Zugang und keinen Sammelbenutzer von assfinet.
+  Legen Sie aus Datenschutzgründen für jeden Bestand einen eigenen technischen Benutzer an. Verwenden Sie dafür eine E-Mail-Adresse Ihres Büros, auf deren Postfach Sie Zugriff haben. Adressen mit `@cloudshowcase` sind assfinet-intern.
 </Info>
 
 **Das brauchen Sie:**
@@ -39,13 +39,15 @@ Mit assfinet AMS holt HalloFelix Ihre Kunden, Verträge und Dokumente aus Ihrem 
 
     ![Freigaben mit Plus-Knopf](/images/assfinet-ams/schritt-3.png)
   </Step>
-  <Step title="Lizenz und Profil wählen">
-    Wählen Sie als **Benutzerlizenz** „Mitarbeiter - Innendienst Vollzeit (ams6)" und als **Berechtigungsprofil** „Standard Mitarbeiter". Wenn Ihre Lizenz ein Profil „API" anbietet, nehmen Sie dieses. Klicken Sie auf **Speichern**.
+  <Step title="Freigabe und Rollen zuweisen">
+    Richten Sie die Freigabe für den Bestand ein, den Sie verbinden möchten. Der API-Benutzer braucht die Rollen **Mitarbeiter-Innendienst** und **Administration**. Prüfen Sie, ob die gewählte Benutzerlizenz und das Berechtigungsprofil zusammen beide Rollen abdecken. Falls Sie die Rollen nicht zuordnen können, wenden Sie sich an den assfinet-Support. Klicken Sie auf **Speichern**.
 
-    ![Benutzerlizenz und Berechtigungsprofil wählen](/images/assfinet-ams/schritt-4.png)
+    ![Auswahl von Benutzerlizenz und Berechtigungsprofil im assfinet-Testsystem](/images/assfinet-ams/schritt-4.png)
+
+    Die Abbildung zeigt das assfinet-Testsystem. Die Bezeichnungen der Lizenz und des Profils können in Ihrem AdminCenter abweichen.
   </Step>
   <Step title="Prüfen">
-    Unter **Freigaben** steht jetzt eine Zeile mit der Lizenz und dem Profil.
+    Prüfen Sie unter **Freigaben** die Lizenznummer und das zugewiesene Profil für Ihren Bestand.
 
     ![Freigabe in der Liste](/images/assfinet-ams/schritt-5.png)
   </Step>
@@ -68,7 +70,7 @@ Mit assfinet AMS holt HalloFelix Ihre Kunden, Verträge und Dokumente aus Ihrem 
   <Step title="Zugangsdaten eintragen">
     Tragen Sie ein:
 
-    - **Lizenznummer** Ihres Bestands, zum Beispiel `00571`
+    - **Lizenznummer** Ihres Bestands, zum Beispiel `12345`
     - **Technischer API-Benutzer (E-Mail)**: die Adresse aus Teil 1
     - **Passwort**: das Passwort, das Sie festgelegt haben
 
@@ -88,7 +90,7 @@ HalloFelix gleicht danach Ihre Kunden ab. Beim ersten Mal kann das einige Minute
 | --- | --- |
 | Zugangsdaten oder Lizenznummer ungültig | E-Mail, Passwort und Lizenznummer prüfen |
 | AGB nicht bestätigt | Teil 1, letzter Schritt: einmal im Browser mit dem API-Benutzer anmelden und die AGB bestätigen |
-| Nicht für die Lizenznummer freigeschaltet | Teil 1, Schritte 3 bis 5: Freigabe mit Lizenz und Profil prüfen |
+| Nicht für die Lizenznummer freigeschaltet | Teil 1, Schritte 3 bis 5: Freigabe für die Lizenznummer sowie die Rollen Mitarbeiter-Innendienst und Administration prüfen |
 | Dieser Benutzer wird bereits für einen anderen Bestand verwendet | Für jeden Bestand einen eigenen Benutzer anlegen |
 | assfinet ist gerade nicht erreichbar | Später erneut versuchen |
 
