@@ -58,7 +58,8 @@
               "funktionen/sms-an-anrufer",
               "funktionen/email-an-anrufer",
               "funktionen/whatsapp-an-anrufer",
-              "funktionen/erweiterte-einstellungen"
+              "funktionen/erweiterte-einstellungen",
+              "funktionen/anrufe-exportieren"
             ]
           },
           {

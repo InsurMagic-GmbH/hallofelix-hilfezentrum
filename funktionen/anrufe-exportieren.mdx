@@ -1,0 +1,94 @@
+---
+title: "Anrufe exportieren und Aufnahmen herunterladen"
+description: "Die Anrufliste als CSV-Datei für Excel speichern und Gesprächsaufnahmen als MP3 herunterladen, im Dashboard oder über KI-Assistenten und die API."
+---
+
+## Überblick
+
+- **Anrufliste als CSV:** alle Anrufe Ihrer aktuellen Filter in einer Datei, die sich direkt in Excel öffnen lässt.
+- **Aufnahme als MP3:** die Gesprächsaufnahme eines Anrufs als MP3-Datei, die auf jedem Gerät abspielbar ist.
+
+<Info>
+  Den Export als CSV sehen nur **Admins** Ihres Kontos. Aufnahmen kann jedes Teammitglied herunterladen.
+</Info>
+
+## Anrufliste als CSV exportieren
+
+<Steps>
+  <Step title="Anrufliste öffnen">
+    Öffnen Sie links **Anrufe**
+  </Step>
+  <Step title="Filter setzen">
+    Wählen Sie Zeitraum, Status, Richtung oder andere Filter. Der Export enthält genau die Anrufe dieser Filter, nicht nur die Seite, die Sie gerade sehen
+  </Step>
+  <Step title="Exportieren">
+    Klicken Sie oben in der Liste auf das Symbol **Exportieren (CSV)**. Die Datei `Anrufe-JJJJ-MM-TT.csv` wird heruntergeladen
+  </Step>
+</Steps>
+
+Die Datei enthält pro Anruf eine Zeile mit diesen Spalten:
+
+| Spalte | Inhalt |
+| --- | --- |
+| Datum, Uhrzeit | Zeitpunkt des Anrufs (deutsche Zeit) |
+| Richtung | eingehend oder ausgehend |
+| Anrufer, Telefonnummer, Kundennummer | wie in der Anrufliste |
+| Dauer | Gesprächsdauer, z. B. `1:31` |
+| Status, Vorgang | Status der Aufgabe und Vorgangsart |
+| Zusammenfassung | Zusammenfassung des Gesprächs |
+| Weitergeleitet an | Nummer, an die Felix weitergeleitet hat |
+| Gesprächsverlauf | Das ganze Gespräch in einer Zelle („Kunde: … \| Assistent: …“). Hat der Anrufer dem Mitschreiben nicht zugestimmt, steht hier nur ein Hinweis. |
+
+Ein Export enthält höchstens **5.000 Anrufe**. Passen mehr Anrufe zu Ihren Filtern, grenzen Sie den Zeitraum ein und exportieren Sie in mehreren Teilen.
+
+<Tip>
+  Die Datei ist für Excel vorbereitet: Umlaute und Spalten werden beim Doppelklick richtig angezeigt, ohne Import-Assistent. Sehr lange Gespräche werden nach etwa 32.000 Zeichen gekürzt (die Grenze einer Excel-Zelle); vollständig sehen Sie sie in HalloFelix.
+</Tip>
+
+## Aufnahme als MP3 herunterladen
+
+<Steps>
+  <Step title="Anruf öffnen">
+    Klicken Sie in der Anrufliste auf einen Anruf
+  </Step>
+  <Step title="Herunterladen">
+    Klicken Sie im Player der Aufnahme auf **Aufnahme herunterladen**. Die Datei heißt zum Beispiel `Anruf-2026-12-15-1432-Max-Mustermann.mp3`
+  </Step>
+</Steps>
+
+Bei Stereo-Aufnahmen hören Sie den Anrufer und Felix auf getrennten Kanälen (links und rechts).
+
+### Wann es keine Aufnahme gibt
+
+- Der Anrufer hat der Aufzeichnung **nicht zugestimmt**.
+- Die Aufnahme wurde nach der **Aufbewahrungsfrist** Ihres Kontos gelöscht (Einstellungen → Unternehmen, Standard 30 Tage). Transkript und Zusammenfassung bleiben erhalten.
+
+## Über KI-Assistenten (MCP) und die API
+
+Beides geht auch über einen verbundenen KI-Assistenten wie ChatGPT oder Claude, zum Beispiel mit „Exportiere alle Anrufe vom November als CSV“ oder „Lade die Aufnahme des letzten Anrufs von Herrn Müller als MP3 herunter“.
+
+| Tool | API | Ergebnis |
+| --- | --- | --- |
+| `export_calls_csv` | `GET /calls/export` | Download-Link zur CSV-Datei (15 Minuten gültig), mit denselben Filtern wie die Anrufliste |
+| `get_call_recording` | `GET /calls/{callId}/recording` | Download-Link zur Aufnahme als MP3 (15 Minuten gültig) oder als Originaldatei (60 Minuten gültig) |
+
+Mehr dazu unter [Verfügbare Tools](/mcp/tools).
+
+## Weiterführende Links
+
+<CardGroup cols={2}>
+  <Card
+    title="Verfügbare Tools (MCP)"
+    icon="plug"
+    href="/mcp/tools"
+  >
+    Alle Tools für KI-Assistenten
+  </Card>
+  <Card
+    title="DSGVO-konform nutzen"
+    icon="shield-check"
+    href="/infos-hilfe/dsgvo-konform-nutzen"
+  >
+    Aufzeichnung und Einwilligung
+  </Card>
+</CardGroup>
