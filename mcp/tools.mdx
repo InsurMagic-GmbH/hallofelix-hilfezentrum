@@ -87,6 +87,8 @@ Eingehende und ausgehende Telefonate Ihrer Telefon-Assistenten mit Transkript, Z
 | --- | --- | --- |
 | `list_calls` | Listet Anrufe mit Transkript, Zusammenfassung, erkannten Daten und Aufgabe (Status, Zuständig, Vorgang). Filter nach Zeitraum, Richtung, Status, Kampagne, Kunde oder Assistent. | Lesen |
 | `get_call` | Ruft einen Anruf vollständig ab: Transkript, Zusammenfassung, Kunde, Kampagne und Assistent. Aufnahme-Links sind 60 Minuten gültig. | Lesen |
+| `export_calls_csv` | Exportiert die Anrufliste als CSV-Datei für Excel (wie „Exportieren (CSV)“ im Dashboard), mit denselben Filtern, höchstens 5.000 Anrufe. Liefert einen Download-Link. | Lesen |
+| `get_call_recording` | Liefert einen Download-Link zur Aufnahme eines Anrufs als MP3 oder als Originaldatei. | Lesen |
 | `update_call` | Bewertet einen Anruf und setzt Status, Zuständigkeit und Vorgang der Aufgabe. | Ändert oder löscht |
 | `bulk_update_call_status` | Setzt den Aufgabenstatus von bis zu 1.000 Anrufen auf einmal, z. B. auf „Fertig“. | Ändert oder löscht |
 | `delete_call` | Löscht einen Anruf samt Aufnahme, Transkript, Aufgabe und Notizen endgültig. | Ändert oder löscht |
