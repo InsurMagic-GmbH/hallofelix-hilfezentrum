@@ -69,6 +69,12 @@
             ]
           },
           {
+            "group": "Warteschleife",
+            "pages": [
+              "funktionen/warteschleife"
+            ]
+          },
+          {
             "group": "WhatsApp",
             "pages": [
               "whatsapp/app-oder-api",
